@@ -3,7 +3,7 @@
   "short_name": "Gastos",
   "description": "Controle pessoal de gastos, cartões e reembolsos",
   "lang": "pt-BR",
-  "start_url": "./#painel",
+  "start_url": "./#resumo",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
